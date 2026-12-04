@@ -1,0 +1,10 @@
+flask
+pyodbc
+werkzeug
+Flask
+gunicorn
+flask
+psycopg[binary]
+python-dotenv
+gunicorn
+

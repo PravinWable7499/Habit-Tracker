@@ -1,0 +1,8 @@
+cat << 'EOF' > .gitignore
+.env
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+EOF
